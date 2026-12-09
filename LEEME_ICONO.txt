@@ -1,0 +1,1 @@
+IMPORTANTE: conserva la carpeta icons que ya tienes en tu proyecto. Debe contener exactamente icons/icon.png. No borres ni renombres ese archivo.
